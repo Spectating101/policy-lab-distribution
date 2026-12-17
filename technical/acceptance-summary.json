@@ -1,0 +1,158 @@
+{
+  "scope": "same authored fictional acceptance cases; no independent holdout, customer or vendor validation",
+  "original_matches": 12,
+  "integrated_matches": 15,
+  "case_count": 15,
+  "results": [
+    {
+      "case": "valid-export",
+      "original_expected": "PASS",
+      "original_observed": "PASS",
+      "original_match": true,
+      "scoped_expected": "PASS",
+      "integrated_observed": "PASS",
+      "readiness_executed": true,
+      "integrated_match": true
+    },
+    {
+      "case": "nonoverlap",
+      "original_expected": "PASS",
+      "original_observed": "PASS",
+      "original_match": true,
+      "scoped_expected": "PASS",
+      "integrated_observed": "PASS",
+      "readiness_executed": true,
+      "integrated_match": true
+    },
+    {
+      "case": "exact-capacity-claim",
+      "original_expected": "PASS",
+      "original_observed": "PASS",
+      "original_match": true,
+      "scoped_expected": "PASS",
+      "integrated_observed": "PASS",
+      "readiness_executed": true,
+      "integrated_match": true
+    },
+    {
+      "case": "missing-claims",
+      "original_expected": "MISSING_EVIDENCE",
+      "original_observed": "MISSING_EVIDENCE",
+      "original_match": true,
+      "scoped_expected": "MISSING_EVIDENCE",
+      "integrated_observed": "MISSING_EVIDENCE",
+      "readiness_executed": true,
+      "integrated_match": true
+    },
+    {
+      "case": "wrong-record-basis",
+      "original_expected": "MISSING_EVIDENCE",
+      "original_observed": "MISSING_EVIDENCE",
+      "original_match": true,
+      "scoped_expected": "MISSING_EVIDENCE",
+      "integrated_observed": "MISSING_EVIDENCE",
+      "readiness_executed": true,
+      "integrated_match": true
+    },
+    {
+      "case": "prior-period-record",
+      "original_expected": "MISSING_EVIDENCE",
+      "original_observed": "MISSING_EVIDENCE",
+      "original_match": true,
+      "scoped_expected": "MISSING_EVIDENCE",
+      "integrated_observed": "MISSING_EVIDENCE",
+      "readiness_executed": true,
+      "integrated_match": true
+    },
+    {
+      "case": "conflicting-record",
+      "original_expected": "BLOCK",
+      "original_observed": "BLOCK",
+      "original_match": true,
+      "scoped_expected": "BLOCK",
+      "integrated_observed": "BLOCK",
+      "readiness_executed": true,
+      "integrated_match": true
+    },
+    {
+      "case": "overallocated",
+      "original_expected": "BLOCK",
+      "original_observed": "BLOCK",
+      "original_match": true,
+      "scoped_expected": "BLOCK",
+      "integrated_observed": "BLOCK",
+      "readiness_executed": true,
+      "integrated_match": true
+    },
+    {
+      "case": "small-overlap",
+      "original_expected": "PASS",
+      "original_observed": "PASS",
+      "original_match": true,
+      "scoped_expected": "PASS",
+      "integrated_observed": "PASS",
+      "readiness_executed": true,
+      "integrated_match": true
+    },
+    {
+      "case": "capacity-contradiction",
+      "original_expected": "BLOCK",
+      "original_observed": "BLOCK",
+      "original_match": true,
+      "scoped_expected": "BLOCK",
+      "integrated_observed": "BLOCK",
+      "readiness_executed": true,
+      "integrated_match": true
+    },
+    {
+      "case": "no-capacity",
+      "original_expected": "MISSING_EVIDENCE",
+      "original_observed": "MISSING_EVIDENCE",
+      "original_match": true,
+      "scoped_expected": "MISSING_EVIDENCE",
+      "integrated_observed": "MISSING_EVIDENCE",
+      "readiness_executed": true,
+      "integrated_match": true
+    },
+    {
+      "case": "pre-commissioning",
+      "original_expected": "BLOCK",
+      "original_observed": "BLOCK",
+      "original_match": true,
+      "scoped_expected": "BLOCK",
+      "integrated_observed": "BLOCK",
+      "readiness_executed": true,
+      "integrated_match": true
+    },
+    {
+      "case": "interior-gap",
+      "original_expected": "NOT_PASS",
+      "original_observed": "PASS",
+      "original_match": false,
+      "scoped_expected": "MISSING_EVIDENCE",
+      "integrated_observed": "MISSING_EVIDENCE",
+      "readiness_executed": false,
+      "integrated_match": true
+    },
+    {
+      "case": "uncovered-edge",
+      "original_expected": "NOT_PASS",
+      "original_observed": "PASS",
+      "original_match": false,
+      "scoped_expected": "MISSING_EVIDENCE",
+      "integrated_observed": "MISSING_EVIDENCE",
+      "readiness_executed": false,
+      "integrated_match": true
+    },
+    {
+      "case": "duplicate-interval",
+      "original_expected": "NOT_PASS",
+      "original_observed": "ERROR",
+      "original_match": false,
+      "scoped_expected": "ERROR",
+      "integrated_observed": "ERROR",
+      "readiness_executed": false,
+      "integrated_match": true
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "source_commit": "96e9c250a5b80df7f2bf3cf385a723a8aa9ca590",
+  "source_dirty": false,
+  "status": "unpublished research distribution; hashes are not signatures",
+  "files": {
+    "START_HERE.txt": {
+      "bytes": 312,
+      "sha256": "9fada5a28ac0519b5f2870905d560bd4ef6ee844fde2043c020c3b0225eefd3c"
+    },
+    "briefing/BRIEF.md": {
+      "bytes": 4590,
+      "sha256": "e68c771cfbe34ebaec64d4243659e8ddb83d05038348d83e8976a645c73b8e29"
+    },
+    "briefing/DISTRIBUTION.md": {
+      "bytes": 4610,
+      "sha256": "41ce9c804ee7cf81b36148e3cee56efa842606c009eefb7335ce9f397cf22cae"
+    },
+    "briefing/EVIDENCE.md": {
+      "bytes": 5450,
+      "sha256": "3d41e16e76883fc294b7b5a3ca018aec30481c7da5d2dbd759d49e6d37ccf677"
+    },
+    "evidence/AGGREGATES.json": {
+      "bytes": 4785,
+      "sha256": "4be88bea91bfd3ab59fe70a790664223ad77de3646e2932b6b32829cad2aff2b"
+    },
+    "policy-lab-offline-web.zip": {
+      "bytes": 48570,
+      "sha256": "ebd9c6c222d45538f0c29c3a166590e5e913dc4af5f2bd170ac280e22e117ddb"
+    },
+    "policy-lab-verification-0.1.0-rc.2.tgz": {
+      "bytes": 138211,
+      "sha256": "756fe7e245279efc46ec3598cafe99c9db442b12a67a309fd5e27e99dbef1a58"
+    },
+    "spk_derivatives-0.5.0-py3-none-any.whl": {
+      "bytes": 87162,
+      "sha256": "f7631f07eee8120af99359053bac43bae724b6a438a3e88494565c3baaf136fe"
+    }
+  }
+}

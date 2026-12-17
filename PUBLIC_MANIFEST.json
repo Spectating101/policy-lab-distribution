@@ -1,0 +1,25 @@
+{
+  "source_release": "96e9c250a5b80df7f2bf3cf385a723a8aa9ca590",
+  "scope": "project documentation and research downloads only",
+  "sha256": {
+    ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "MANIFEST.json": "4124a59923dd4f67b9961240be8e5a5ea3af64cde3ccf1dcf2b78721a1801e1a",
+    "README.md": "9498c5927afbf5e857bdbdb445ca43fb13a776e2068b8ee834cde7f560bfc872",
+    "START_HERE.txt": "9fada5a28ac0519b5f2870905d560bd4ef6ee844fde2043c020c3b0225eefd3c",
+    "briefing/BRIEF.md": "e68c771cfbe34ebaec64d4243659e8ddb83d05038348d83e8976a645c73b8e29",
+    "briefing/DISTRIBUTION.md": "41ce9c804ee7cf81b36148e3cee56efa842606c009eefb7335ce9f397cf22cae",
+    "briefing/EVIDENCE.md": "3d41e16e76883fc294b7b5a3ca018aec30481c7da5d2dbd759d49e6d37ccf677",
+    "evidence/AGGREGATES.json": "4be88bea91bfd3ab59fe70a790664223ad77de3646e2932b6b32829cad2aff2b",
+    "index.html": "7e42dc8e5794a7ec04c5d138b09b5b7c6515a1a0e8390b0611ddefcd15ca798c",
+    "policy-lab-offline-web.zip": "ebd9c6c222d45538f0c29c3a166590e5e913dc4af5f2bd170ac280e22e117ddb",
+    "policy-lab-verification-0.1.0-rc.2.tgz": "756fe7e245279efc46ec3598cafe99c9db442b12a67a309fd5e27e99dbef1a58",
+    "solarpunk-external-kit.zip": "7ac679251b9a91650e4574c0f12a25e6ddf281b2d54161a2ba820a779c315804",
+    "spk_derivatives-0.5.0-py3-none-any.whl": "f7631f07eee8120af99359053bac43bae724b6a438a3e88494565c3baaf136fe",
+    "technical/acceptance-summary.json": "849fbfc2bf03a88f0321d2a2f1cf45b0cd115d5aefc490aeedcb925e1b3cd4e0",
+    "technical/energy-claim-challenge.zip": "32a782dc588dd2b7f2ac315625457ba057457e40c8dca9d67c40e8d8613774a8",
+    "technical/work-sample.md": "23065099f29a09ff22d5eff82a375012bbc1c6b30e2b82a4b768ae51c176484b",
+    "try/engine.js": "e41f83541aa23b59d2c9d419410df8dfd3af4b43368ac8cc46af55d90885b7a2",
+    "try/example.csv": "dc03a9a743ae2632389954edca3420e8fdae7bb0caafce0c1f9e185dfb1dd6e3",
+    "try/index.html": "d6acb0cd5829a6965226c11fa9615ac0a24a2b1dad4b586d3fb1d213c1f20c85"
+  }
+}

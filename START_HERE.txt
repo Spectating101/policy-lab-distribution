@@ -1,0 +1,5 @@
+SolarPunk / Policy Lab external research kit
+Read briefing/BRIEF.md, then briefing/DISTRIBUTION.md.
+Open the offline web zip or install one of the packages.
+See briefing/EVIDENCE.md and evidence/AGGREGATES.json for evidence and limitations.
+No outreach drafts, private records, or token sale materials included.

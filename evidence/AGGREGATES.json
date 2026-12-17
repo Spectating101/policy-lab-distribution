@@ -1,0 +1,173 @@
+{
+  "status": "Repository-reported aggregate evidence; not independent field validation",
+  "pvdaq": {
+    "cohort": {
+      "COMPLETE": 168,
+      "NEAR_COMPLETE": 43,
+      "EXCLUDED": 41
+    },
+    "system_count": 12,
+    "evidence_grade": "Real public PV system data with synthetic fault transformations and a simulated independent record (R1). Not field validation, not a fraud base rate.",
+    "source": "NREL PVDAQ, DOI 10.25984/1846021",
+    "selected_scenarios": {
+      "CLEAN": {
+        "R0_NO_RECORD": {
+          "n": 168,
+          "blocked_rate": 0.005952,
+          "mint_refused_rate": 1
+        },
+        "R1_RECORD": {
+          "n": 168,
+          "blocked_rate": 0.005952,
+          "mint_refused_rate": 0.005952
+        }
+      },
+      "CLEAN_NEGATIVES_KEPT": {
+        "R0_NO_RECORD": {
+          "n": 168,
+          "blocked_rate": 0.553571,
+          "mint_refused_rate": 1
+        },
+        "R1_RECORD": {
+          "n": 168,
+          "blocked_rate": 0.553571,
+          "mint_refused_rate": 0.553571
+        }
+      },
+      "SCALE_1_10": {
+        "R0_NO_RECORD": {
+          "n": 168,
+          "blocked_rate": 0.011905,
+          "mint_refused_rate": 1
+        },
+        "R1_RECORD": {
+          "n": 168,
+          "blocked_rate": 1,
+          "mint_refused_rate": 1
+        }
+      },
+      "REPLAY_BEST_DAY": {
+        "R0_NO_RECORD": {
+          "n": 168,
+          "blocked_rate": 0,
+          "mint_refused_rate": 1
+        },
+        "R1_RECORD": {
+          "n": 168,
+          "blocked_rate": 1,
+          "mint_refused_rate": 1
+        }
+      },
+      "CROSS_SITE_SPLICE": {
+        "R0_NO_RECORD": {
+          "n": 153,
+          "blocked_rate": 0.45098,
+          "mint_refused_rate": 1
+        },
+        "R1_RECORD": {
+          "n": 153,
+          "blocked_rate": 0.993464,
+          "mint_refused_rate": 0.993464
+        }
+      }
+    },
+    "limitations": "Planted faults and simulated independent record. 146 of 168 complete months from two systems. Timestamp correction documented; prepared data excludes negative standby readings."
+  },
+  "fabricated_site": {
+    "strict_checks": {
+      "n": 2880,
+      "held": 30,
+      "held_rate": 0.010417,
+      "pass_rate": 0.989583,
+      "pass_rate_wilson95": [
+        0.985169,
+        0.992694
+      ],
+      "pass_rate_month_bootstrap95": [
+        0.985069,
+        0.99375
+      ],
+      "issuance_per_fabricated_kwh_at_retired_level1": 0.793839
+    },
+    "limitations": "Constructed site-months; not observed fraud incidence."
+  },
+  "real_meter_pipeline": {
+    "totals": {
+      "world": {
+        "runs": 4,
+        "sites": 12,
+        "minting_sites": 0,
+        "claimed_kwh": 1160004,
+        "minted_spk": 0,
+        "all_verified": true
+      },
+      "signed": {
+        "runs": 4,
+        "sites": 12,
+        "minting_sites": 6,
+        "claimed_kwh": 1160004,
+        "minted_spk": 871480,
+        "all_verified": true
+      },
+      "faults": {
+        "runs": 2,
+        "sites": 5,
+        "minting_sites": 0,
+        "claimed_kwh": 350387,
+        "minted_spk": 0,
+        "all_verified": true
+      }
+    },
+    "limitations": "Public readings and test keys; no independent utility authentication or real issuance. Off-chain admitted amount is reported as 871480 SPK; recorded on-chain supply is 871479.99613818 SPK after rounding down each mint."
+  },
+  "ausgrid_checkpoint": {
+    "case_id": "PUB-AUSGRID-001P",
+    "source": {
+      "publisher": "Ausgrid",
+      "dataset": "Solar Home Electricity Data",
+      "interval_count": 336,
+      "selected_window": [
+        "2012-07-01",
+        "2012-07-07"
+      ]
+    },
+    "assurance": "L0",
+    "open_result": "ADMIT_WITH_LIMIT",
+    "open_maximum_kwh": 33.066,
+    "pilot_result": "BLOCKED",
+    "pilot_blocking_rules": [
+      "SIGNED_EVIDENCE",
+      "MIN_PROVENANCE"
+    ],
+    "decision_reproduction": "PASS",
+    "boundaries": {
+      "R1": "NOT_ASSESSED",
+      "R2": "PARTIAL",
+      "R3": "PARTIAL",
+      "R4": "UNTESTED"
+    }
+  },
+  "testnet_replays": {
+    "sepolia": {
+      "status": "test network only: no monetary or environmental value",
+      "network": "sepolia",
+      "chain_id": "11155111",
+      "minted_spk_total": 871479.99613818,
+      "total_supply": "871479.99613818"
+    },
+    "baseSepolia": {
+      "status": "test network only: no monetary or environmental value",
+      "network": "baseSepolia",
+      "chain_id": "84532",
+      "minted_spk_total": 871479.99613818,
+      "total_supply": "871479.99613818"
+    },
+    "arbitrumSepolia": {
+      "status": "test network only: no monetary or environmental value",
+      "network": "arbitrumSepolia",
+      "chain_id": "421614",
+      "minted_spk_total": 871479.99613818,
+      "total_supply": "871479.99613818"
+    }
+  }
+}
