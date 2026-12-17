@@ -10,7 +10,7 @@
     "briefing/DISTRIBUTION.md": "41ce9c804ee7cf81b36148e3cee56efa842606c009eefb7335ce9f397cf22cae",
     "briefing/EVIDENCE.md": "3d41e16e76883fc294b7b5a3ca018aec30481c7da5d2dbd759d49e6d37ccf677",
     "evidence/AGGREGATES.json": "4be88bea91bfd3ab59fe70a790664223ad77de3646e2932b6b32829cad2aff2b",
-    "index.html": "7e42dc8e5794a7ec04c5d138b09b5b7c6515a1a0e8390b0611ddefcd15ca798c",
+    "index.html": "974ebfeaa14f933c984c193c8424cd5e658abf3eedb069239442d3b6983a2b24",
     "policy-lab-offline-web.zip": "ebd9c6c222d45538f0c29c3a166590e5e913dc4af5f2bd170ac280e22e117ddb",
     "policy-lab-verification-0.1.0-rc.2.tgz": "756fe7e245279efc46ec3598cafe99c9db442b12a67a309fd5e27e99dbef1a58",
     "solarpunk-external-kit.zip": "7ac679251b9a91650e4574c0f12a25e6ddf281b2d54161a2ba820a779c315804",
@@ -21,5 +21,8 @@
     "try/engine.js": "e41f83541aa23b59d2c9d419410df8dfd3af4b43368ac8cc46af55d90885b7a2",
     "try/example.csv": "dc03a9a743ae2632389954edca3420e8fdae7bb0caafce0c1f9e185dfb1dd6e3",
     "try/index.html": "d6acb0cd5829a6965226c11fa9615ac0a24a2b1dad4b586d3fb1d213c1f20c85"
+  },
+  "download_routes": {
+    "spk_derivatives-0.5.0-py3-none-any.whl": "https://raw.githubusercontent.com/Spectating101/policy-lab-distribution/main/spk_derivatives-0.5.0-py3-none-any.whl"
   }
 }
