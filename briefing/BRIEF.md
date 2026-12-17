@@ -1,6 +1,8 @@
 # Evidence before issuance
 ## SolarPunk / Policy Lab — research and engineering brief
 
+**Public reproducibility:** the synthetic CLI/browser demonstrations and scoped acceptance replay are executable from the public distribution. The PVDAQ, meter and testnet research results below are reported summaries; full reproduction needs authorized source access.
+
 **Research question:** When can a renewable electricity measurement justify a financial or accounting claim?
 
 SolarPunk began as an energy-linked monetary hypothesis. The research found that energy expenditure does not establish a reliable price anchor and that renewable electricity's time, location, storage and verification constraints matter. The surviving proposition is narrower and testable: an energy claim must be bounded by independently authenticated evidence and explicit rules.
@@ -40,7 +42,7 @@ These are repository-reported results, not independently endorsed performance. T
 
 Not accredited meter certification, an energy certificate registry, a production financial product, a price guarantee, verified emissions reduction, legal issuance authority, or demonstrated market demand. No utility has independently authenticated the reported SPK run. Any field or commercial deployment requires separate review, authorization and appropriate security and regulatory checks.
 
-Public demonstration: https://spectating101.github.io/solarpunk-coin/demo/
+Public demonstration: https://spectating101.github.io/policy-lab-distribution/try/index.html
 Repository provenance: Spectating101/solarpunk-coin (private source; access by arrangement). See [Evidence and limits](EVIDENCE.md) for a self-contained summary of the financial research limits.
 
 
